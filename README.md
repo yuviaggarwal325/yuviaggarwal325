@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Yuvraj 👋
 
-<!--
-**yuviaggarwal325/yuviaggarwal325** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- MBA in Marketing
+- Working in E-commerce and Brand Management
+- Interested in Automation and AI
 
-Here are some ideas to get you started:
+## Currently Learning
+- Python
+- Web Scraping
+- Git & GitHub
+- APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Interests
+- Data Analysis
+- E-commerce Operations
+- Automation Tools
+- AI-Assisted Development
+
+## Goals for 2025
+- Build useful automation tools
+- Learn software development
+- Explore AI applications in business
